@@ -1,0 +1,91 @@
+{
+  "group_by": [
+    "instrument",
+    "session"
+  ],
+  "groups": [
+    {
+      "findings": 6,
+      "first_utc": "2026-01-02T09:00:00+00:00",
+      "key": {
+        "instrument": "ALPHA",
+        "session": "2026-01-02-AM"
+      },
+      "last_utc": "2026-01-02T09:04:30+00:00",
+      "rows": 6
+    },
+    {
+      "findings": 0,
+      "first_utc": "2026-01-05T09:00:00+00:00",
+      "key": {
+        "instrument": "ALPHA",
+        "session": "2026-01-05-AM"
+      },
+      "last_utc": "2026-01-05T09:02:00+00:00",
+      "rows": 3
+    },
+    {
+      "findings": 0,
+      "first_utc": "2026-01-02T09:00:00+00:00",
+      "key": {
+        "instrument": "BETA",
+        "session": "2026-01-02-AM"
+      },
+      "last_utc": "2026-01-02T09:02:00+00:00",
+      "rows": 3
+    }
+  ],
+  "issues": [
+    {
+      "group": {
+        "instrument": "ALPHA",
+        "session": "2026-01-02-AM"
+      },
+      "row": 3,
+      "type": "ohlc_order"
+    },
+    {
+      "group": {
+        "instrument": "ALPHA",
+        "session": "2026-01-02-AM"
+      },
+      "row": 7,
+      "type": "negative_volume"
+    },
+    {
+      "group": {
+        "instrument": "ALPHA",
+        "session": "2026-01-02-AM"
+      },
+      "type": "unsorted"
+    },
+    {
+      "count": 2,
+      "group": {
+        "instrument": "ALPHA",
+        "session": "2026-01-02-AM"
+      },
+      "timestamp": "2026-01-02T09:01:00+00:00",
+      "type": "duplicate_timestamp"
+    },
+    {
+      "after": "2026-01-02T09:02:00+00:00",
+      "group": {
+        "instrument": "ALPHA",
+        "session": "2026-01-02-AM"
+      },
+      "seconds": 120.0,
+      "type": "gap"
+    },
+    {
+      "after": "2026-01-02T09:04:00+00:00",
+      "group": {
+        "instrument": "ALPHA",
+        "session": "2026-01-02-AM"
+      },
+      "seconds": 30.0,
+      "type": "short_interval"
+    }
+  ],
+  "rows": 12
+}

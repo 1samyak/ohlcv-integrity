@@ -1,0 +1,29 @@
+{
+  "bars": [
+    {
+      "timestamp": "2026-01-02T09:00:00+00:00",
+      "open": 10,
+      "high": 12,
+      "low": 9,
+      "close": 11,
+      "volume": 100
+    },
+    {
+      "timestamp": "2026-01-02T09:01:00+00:00",
+      "open": 10,
+      "high": 12,
+      "low": 9,
+      "close": 11,
+      "volume": 100
+    },
+    {
+      "timestamp": "2026-01-02T09:02:00+00:00",
+      "open": 10,
+      "high": 12,
+      "low": 9,
+      "close": 11,
+      "volume": 100
+    }
+  ],
+  "interval_seconds": 60
+}

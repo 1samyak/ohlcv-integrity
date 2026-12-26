@@ -11,6 +11,8 @@ This Python tool reads CSV or JSON, reports exactly what looks wrong and writes 
 Python 3.11 or later. There is nothing to install beyond Python.
 
 ```bash
+git clone https://github.com/1samyak/ohlcv-integrity.git
+cd ohlcv-integrity
 python ohlcv_integrity.py example-messy.csv \
   --group-by instrument,session --interval-seconds 60 \
   --html audit.html --svg audit.svg > findings.json
